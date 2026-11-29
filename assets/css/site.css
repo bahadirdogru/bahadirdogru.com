@@ -1,5 +1,5 @@
 /* bahadirdogru.com
-   shadcn/ui tasarım dili (indigo vurgu), Jekyll için düz CSS.
+   shadcn/ui tasarım dili (vurgu rengi imzanın mavisi), Jekyll için düz CSS.
    Renk değişkenlerinin adları shadcn ile aynıdır. */
 
 @font-face { font-family: "Geist"; font-weight: 100 900; font-display: swap; src: url("../fonts/geist-latin-ext-wght-normal.woff2") format("woff2");
@@ -13,21 +13,21 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(0.993 0.003 277);
-  --foreground: oklch(0.21 0.04 277);
+  --background: oklch(0.993 0.003 242);
+  --foreground: oklch(0.21 0.04 242);
   --card: oklch(1 0 0);
-  --primary: oklch(0.511 0.23 277);
+  --primary: oklch(0.54 0.13 242);
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.95 0.025 277);
-  --secondary-foreground: oklch(0.4 0.17 277);
-  --muted: oklch(0.965 0.012 277);
-  --muted-foreground: oklch(0.5 0.035 277);
-  --accent: oklch(0.945 0.03 277);
-  --border: oklch(0.915 0.018 277);
-  --ring: oklch(0.673 0.18 277);
-  --glow-1: oklch(0.7 0.17 277 / 22%);
-  --glow-2: oklch(0.75 0.16 320 / 18%);
-  --glow-3: oklch(0.8 0.13 195 / 20%);
+  --secondary: oklch(0.95 0.025 242);
+  --secondary-foreground: oklch(0.43 0.1 242);
+  --muted: oklch(0.965 0.012 242);
+  --muted-foreground: oklch(0.5 0.035 242);
+  --accent: oklch(0.945 0.03 242);
+  --border: oklch(0.915 0.018 242);
+  --ring: oklch(0.68 0.12 240);
+  --glow-1: oklch(0.7 0.13 242 / 22%);
+  --glow-2: oklch(0.72 0.12 280 / 14%);
+  --glow-3: oklch(0.82 0.12 200 / 22%);
   --font-sans: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
   --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
@@ -35,21 +35,21 @@
   color-scheme: light;
 }
 .dark {
-  --background: oklch(0.165 0.025 277);
-  --foreground: oklch(0.97 0.008 277);
-  --card: oklch(0.205 0.032 277);
-  --primary: oklch(0.72 0.15 277);
-  --primary-foreground: oklch(0.17 0.05 277);
-  --secondary: oklch(0.29 0.06 277);
-  --secondary-foreground: oklch(0.88 0.07 277);
-  --muted: oklch(0.235 0.035 277);
-  --muted-foreground: oklch(0.74 0.035 277);
-  --accent: oklch(0.285 0.055 277);
-  --border: oklch(0.8 0.08 277 / 16%);
-  --ring: oklch(0.62 0.17 277);
-  --glow-1: oklch(0.55 0.2 277 / 30%);
-  --glow-2: oklch(0.55 0.18 320 / 20%);
-  --glow-3: oklch(0.6 0.12 195 / 18%);
+  --background: oklch(0.165 0.025 242);
+  --foreground: oklch(0.97 0.008 242);
+  --card: oklch(0.205 0.032 242);
+  --primary: oklch(0.75 0.12 237);
+  --primary-foreground: oklch(0.17 0.04 242);
+  --secondary: oklch(0.29 0.06 242);
+  --secondary-foreground: oklch(0.88 0.06 237);
+  --muted: oklch(0.235 0.035 242);
+  --muted-foreground: oklch(0.74 0.035 242);
+  --accent: oklch(0.285 0.055 242);
+  --border: oklch(0.8 0.08 242 / 16%);
+  --ring: oklch(0.62 0.12 240);
+  --glow-1: oklch(0.55 0.13 242 / 32%);
+  --glow-2: oklch(0.52 0.13 280 / 18%);
+  --glow-3: oklch(0.62 0.11 200 / 18%);
   color-scheme: dark;
 }
 
@@ -94,15 +94,13 @@ main { flex: 1; }
   background: color-mix(in oklab, var(--background) 82%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .header-in { height: 3.5rem; display: flex; align-items: center; gap: 1rem; }
 .brand { display: flex; align-items: center; gap: .625rem; font-weight: 600; letter-spacing: -.01em; text-decoration: none; white-space: nowrap; }
-.monogram { display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: calc(var(--radius) - 3px);
-  background: var(--primary); color: var(--primary-foreground); font-size: .6875rem; font-weight: 700; letter-spacing: .02em; }
 .site-nav { display: flex; gap: .125rem; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .site-nav a { padding: .375rem .75rem; border-radius: calc(var(--radius) - 2px); color: var(--muted-foreground); font-size: .875rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
 .site-nav a:hover { color: var(--foreground); background: var(--accent); }
 .site-nav a[aria-current="page"] { color: var(--foreground); background: var(--accent); }
 
 /* ana sayfa ve bölümler */
-.hero { padding: 6rem 0 5rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.hero { padding: 4.5rem 0 5rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .hero h1 { margin: 1.5rem 0 1rem; font-size: clamp(2.5rem, 7vw, 4.25rem); font-weight: 650; line-height: 1.05; letter-spacing: -.045em; }
 .hero .lede { max-width: 38rem; margin-bottom: 2rem; }
 .hero .actions { justify-content: center; }
@@ -215,12 +213,22 @@ pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
   radial-gradient(closest-side, var(--glow-2), transparent) 0 40% / 55% 80% no-repeat,
   radial-gradient(closest-side, var(--glow-3), transparent) 100% 60% / 55% 80% no-repeat; }
 .hero .badge-outline { border-color: color-mix(in oklab, var(--primary) 30%, transparent); color: var(--secondary-foreground); }
-.grad { background: linear-gradient(100deg, oklch(0.55 0.23 277), oklch(0.58 0.23 320)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.dark .grad { background-image: linear-gradient(100deg, oklch(0.76 0.14 277), oklch(0.78 0.15 330)); }
-.monogram { background: linear-gradient(135deg, oklch(0.52 0.23 277), oklch(0.56 0.23 320)); color: #fff; }
+.grad { background: linear-gradient(100deg, oklch(0.54 0.15 250), oklch(0.62 0.12 210)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dark .grad { background-image: linear-gradient(100deg, oklch(0.73 0.13 245), oklch(0.83 0.11 205)); }
 
-.card { --h: 277; background: linear-gradient(160deg, oklch(0.7 0.15 var(--h) / 11%), transparent 55%), var(--card); }
-.card:nth-child(2) { --h: 195; }
+/* imza: tek renkli SVG maske olarak kullanılır */
+.sig { display: block; aspect-ratio: 1077 / 549; background: currentColor;
+  -webkit-mask: url("../images/signature.svg") center / contain no-repeat; mask: url("../images/signature.svg") center / contain no-repeat; }
+.brand-sig { width: 3rem; flex: none; color: var(--primary); transition: transform .2s; }
+.brand:hover .brand-sig { transform: rotate(-4deg); }
+.avatar { display: grid; place-items: center; width: 8.5rem; height: 8.5rem; margin-bottom: 1.75rem; border-radius: 2.25rem; color: #fff;
+  background: linear-gradient(145deg, #1a9be0, #0877b3); box-shadow: 0 20px 45px -18px rgb(11 138 203 / 65%), inset 0 1px 0 rgb(255 255 255 / 25%); }
+.avatar .sig { width: 76%; filter: drop-shadow(0 2px 2px rgb(0 40 70 / 25%)); animation: sign 1.4s .15s cubic-bezier(.6, 0, .2, 1) both; }
+/* Arap harfleri sağdan sola yazılır; imza da sağdan açılır */
+@keyframes sign { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+
+.card { --h: 242; background: linear-gradient(160deg, oklch(0.7 0.15 var(--h) / 11%), transparent 55%), var(--card); }
+.card:nth-child(2) { --h: 295; }
 .card:nth-child(3) { --h: 55; }
 .card:nth-child(4) { --h: 155; }
 .card:nth-child(5) { --h: 350; }
@@ -233,7 +241,7 @@ pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
 .dark .card .badge { background: oklch(0.3 0.055 var(--h)); color: oklch(0.87 0.09 var(--h)); }
 
 .section-head h2::before { content: ""; display: block; width: 2rem; height: .25rem; margin-bottom: .75rem; border-radius: 99px;
-  background: linear-gradient(90deg, oklch(0.55 0.23 277), oklch(0.62 0.22 320)); }
+  background: linear-gradient(90deg, oklch(0.55 0.14 245), oklch(0.7 0.12 208)); }
 .table tbody th a, .prose a:not(.btn), .callout a { color: var(--primary); text-decoration-color: color-mix(in oklab, var(--primary) 35%, transparent); }
 .table tbody th a:hover, .prose a:not(.btn):hover, .callout a:hover { text-decoration-color: currentColor; }
 .prose .list a { color: inherit; }
@@ -267,7 +275,8 @@ pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
 
 @media (max-width: 720px) {
   .cards { grid-template-columns: minmax(0, 1fr); }
-  .hero { padding: 3.5rem 0 3rem; }
+  .hero { padding: 3rem 0; }
+  .avatar { width: 7rem; height: 7rem; border-radius: 1.875rem; margin-bottom: 1.25rem; }
   .section { padding: 2.5rem 0; }
   .page-head { padding-top: 2.25rem; }
   /* tablo satırları alt alta */
@@ -282,9 +291,16 @@ pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
   .container { padding-left: 1rem; padding-right: 1rem; }
   .header-in { gap: .5rem; }
   .brand-name { display: none; }
-  .site-nav a { padding: .375rem .5rem; }
+  .brand-sig { width: 2.25rem; }
+  .site-nav { gap: 0; }
+  .site-nav a { padding: .375rem .4rem; font-size: .8125rem; }
   .list li { flex-direction: column; gap: .25rem; }
   .pager { grid-template-columns: 1fr; }
   .pager .next { grid-column: 1; }
 }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (max-width: 359px) {
+  .header-in { gap: .25rem; }
+  .brand-sig { width: 1.75rem; }
+  .site-nav a { padding: .375rem .25rem; font-size: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

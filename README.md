@@ -20,7 +20,7 @@ Alt alan adları `_data/sites.yml` dosyasındadır; ana sayfadaki ve `/calismala
 | netsis.bahadirdogru.com | bahadirdogru/netsis-documentation-examples (`docs/`) |
 | tsoft.bahadirdogru.com | bahadirdogru/tsoft-documentation-examples (`docs/`) |
 
-Görünüm [shadcn/ui](https://ui.shadcn.com) tasarım dilini izler (zinc paleti, Geist yazı tipi, açık/koyu tema düğmesi). React veya Tailwind kullanılmaz; bileşen stilleri `assets/css/site.css` içinde düz CSS’tir. Renk değişkeni adları shadcn ile aynıdır. Yazı tipleri `assets/fonts/` altında, SIL OFL lisanslıdır.
+Görünüm [shadcn/ui](https://ui.shadcn.com) tasarım dilini izler (indigo vurgu rengi, her projeye ayrı ton, Geist yazı tipi, açık/koyu tema düğmesi). React veya Tailwind kullanılmaz; bileşen stilleri `assets/css/site.css` içinde düz CSS’tir. Renk değişkeni adları shadcn ile aynıdır. Yazı tipleri `assets/fonts/` altında, SIL OFL lisanslıdır.
 
 ## Yerelde çalıştırma
 

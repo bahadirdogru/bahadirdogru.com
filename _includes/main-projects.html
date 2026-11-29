@@ -3,6 +3,7 @@
   {%- assign tags = s.tag | split: " · " %}
   <article class="card">
     <div class="card-header">
+      <span class="card-icon" aria-hidden="true">{{ s.name | slice: 0 | upcase }}</span>
       <h3 class="card-title"><a class="card-link" href="{{ s.url }}">{{ s.name }}</a>{% include icon.html name="arrow" %}</h3>
       <p class="card-host">{{ s.host }}</p>
     </div>

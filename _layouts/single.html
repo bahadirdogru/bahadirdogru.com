@@ -5,7 +5,7 @@ layout: default
 {%- if page.collection == "posts" -%}{%- assign is_post = true -%}{%- endif -%}
 {%- assign is_note = false -%}
 {%- if page.categories contains "netopenx" -%}{%- assign is_note = true -%}{%- endif %}
-<div class="wrap narrow">
+  <div class="article">
   <article class="prose{% if is_post %} post{% endif %}">
     <header class="page-head">
       {%- if is_note %}
@@ -34,13 +34,13 @@ layout: default
     {{ content }}
 
     {%- if page.collection == "portfolio" and page.site %}
-    <p><a class="btn" href="{{ page.site }}">Siteye git →</a>{% if page.link %} <a class="btn ghost" href="{{ page.link }}">Depoya git →</a>{% endif %}</p>
+    <p class="actions"><a class="btn" href="{{ page.site }}">Siteye git</a>{% if page.link %}<a class="btn btn-outline" href="{{ page.link }}">Depoya git</a>{% endif %}</p>
     {%- elsif page.collection == "portfolio" and page.link %}
-    <p><a class="btn" href="{{ page.link }}">Depoya git →</a></p>
+    <p class="actions"><a class="btn" href="{{ page.link }}">Depoya git</a></p>
     {%- endif %}
 
     {%- if is_post and page.tags.size > 0 %}
-    <p class="tags">{% for t in page.tags %}<span>{{ t }}</span>{% endfor %}</p>
+    <p class="badges tags">{% for t in page.tags %}<span class="badge">{{ t }}</span>{% endfor %}</p>
     {%- endif %}
   </article>
 

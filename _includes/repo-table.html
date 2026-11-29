@@ -1,0 +1,18 @@
+{%- assign projects = site.portfolio | sort: "order" -%}
+<div class="table-card">
+<table class="table">
+  <thead><tr><th scope="col">Depo</th><th scope="col">Açıklama</th><th scope="col">Teknoloji</th></tr></thead>
+  <tbody>
+  {%- for p in projects %}
+    {%- unless p.site %}
+    {%- assign stack = p.stack | split: " · " %}
+    <tr>
+      <th scope="row"><a href="{{ p.link | default: p.url }}">{{ p.title }}</a></th>
+      <td>{{ p.excerpt | strip_html | normalize_whitespace }}</td>
+      <td><span class="badges">{% for t in stack %}<span class="badge">{{ t }}</span>{% endfor %}</span></td>
+    </tr>
+    {%- endunless %}
+  {%- endfor %}
+  </tbody>
+</table>
+</div>

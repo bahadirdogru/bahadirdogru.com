@@ -72,6 +72,5 @@ exclude:
   - markdown_generator
   - talkmap
   - site
-  - _draft
   - node_modules
   - .jekyll-cache

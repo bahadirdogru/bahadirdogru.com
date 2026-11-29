@@ -1,12 +1,9 @@
 # bahadirdogru.com ailesindeki alt alan adları.
-# Ana sayfadaki "Siteler" bölümü ve tüm sayfaların altbilgisi buradan beslenir.
-# mark: logodaki harf (proje sitelerindeki kare logo ile aynı biçim).
+# Ana sayfadaki ve /calismalar/ sayfasındaki "Ana projeler" listesi buradan beslenir.
 
 - name: bdhtml2pdf
   url: https://bdhtml2pdf.bahadirdogru.com/
   host: bdhtml2pdf.bahadirdogru.com
-  mark: P
-  icon: /assets/images/sites/bdhtml2pdf.svg
   tag: Rust · GPL-3.0
   summary: HTML ve JavaScript’i tarayıcı olmadan vektör PDF’e çeviren, wkhtmltopdf’in modern halefi. Tek küçük süreç.
   repo: https://github.com/bahadirdogru/bdhtml2pdf
@@ -14,7 +11,6 @@
 - name: vikunja-enterprise
   url: https://vikunja.bahadirdogru.com/
   host: vikunja.bahadirdogru.com
-  mark: V
   tag: Go · Vue · AGPL-3.0
   summary: Vikunja’nın bağımsız topluluk çatalı. Özel alanlar, iş akışları, onaylar, otomasyon, panolar ve formlar ekler; tek ikili dosya, kendi sunucunuzda.
   repo: https://github.com/bahadirdogru/vikunja-enterprise
@@ -22,15 +18,13 @@
 - name: S3MANAGER
   url: https://s3manager.bahadirdogru.com/
   host: s3manager.bahadirdogru.com
-  mark: S
-  tag: Python · PySide6 · GPL-3.0
+  tag: Rust · Tauri · SvelteKit · GPL-3.0
   summary: DigitalOcean Spaces ve diğer S3 uyumlu depolar için Windows, Linux ve macOS’ta çalışan açık kaynak masaüstü dosya yöneticisi.
   repo: https://github.com/bahadirdogru/S3MANAGER
 
 - name: Netsis Dokümantasyonu
   url: https://netsis.bahadirdogru.com/
   host: netsis.bahadirdogru.com
-  mark: N
   tag: ERP · C# · REST
   summary: Logo Netsis için veritabanı şeması, NetOpenX COM ve NetOpenX REST başvuru belgesi. 700+ tablo, denenmiş kod örnekleri.
   repo: https://github.com/bahadirdogru/netsis-documentation-examples
@@ -38,7 +32,6 @@
 - name: T-Soft Dokümantasyonu
   url: https://tsoft.bahadirdogru.com/
   host: tsoft.bahadirdogru.com
-  mark: T
   tag: E-ticaret · API
-  summary: T-Soft REST1, Admin API v3, uygulama platformu, Storefront API ve tema kodlama için Türkçe başvuru belgesi.
+  summary: T-Soft REST1, Admin API v3, uygulama platformu, Storefront API ve tema kodlama için Türkçe başvuru belgesi. Topluluk belgesidir, resmî bir T-Soft yayını değildir.
   repo: https://github.com/bahadirdogru/tsoft-documentation-examples

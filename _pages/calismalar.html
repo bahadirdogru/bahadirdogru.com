@@ -1,13 +1,20 @@
 ---
-layout: single
+layout: default
 title: Projeler
 permalink: /calismalar/
 description: Bahadır Doğru’nun kendi alt alan adında yayındaki siteleri ve açık kaynak depoları.
 ---
-<p class="lede">Kendi alan adında yayında olan siteler ve GitHub’daki açık kaynak depolar.</p>
+<header class="page-head">
+  <h1>Projeler</h1>
+  <p class="lede">Kendi alan adında yayında olan siteler ve GitHub’daki açık kaynak depolar.</p>
+</header>
 
-<h2>Siteler</h2>
-{% include site-cards.html %}
+<section class="section" aria-labelledby="h-projeler">
+  <div class="section-head"><h2 id="h-projeler">Ana projeler</h2></div>
+  {% include main-projects.html %}
+</section>
 
-<h2>Açık kaynak depolar</h2>
-{% include repo-cards.html %}
+<section class="section" aria-labelledby="h-acik">
+  <div class="section-head"><h2 id="h-acik">Açık kaynak</h2></div>
+  {% include repo-table.html %}
+</section>

@@ -1,13 +1,10 @@
-// Tema düğmesi, kod kopyalama ve liste süzgeci. Alt sitelerdeki davranışla aynı.
+// Tema düğmesi, kod kopyalama ve liste süzgeci.
 (function () {
   var root = document.documentElement;
-  var btn = document.querySelector('.theme-btn');
-  if (btn) btn.addEventListener('click', function () {
-    var dark = root.dataset.theme
-      ? root.dataset.theme === 'dark'
-      : window.matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = dark ? 'light' : 'dark';
-    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  var toggle = document.querySelector('.theme-toggle');
+  if (toggle) toggle.addEventListener('click', function () {
+    var dark = root.classList.toggle('dark');
+    try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
   });
 
   document.querySelectorAll('.prose pre').forEach(function (pre) {

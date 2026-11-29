@@ -1,0 +1,16 @@
+<div class="cards">
+{%- for s in site.data.sites %}
+  {%- assign tags = s.tag | split: " · " %}
+  <article class="card">
+    <div class="card-header">
+      <h3 class="card-title"><a class="card-link" href="{{ s.url }}">{{ s.name }}</a>{% include icon.html name="arrow" %}</h3>
+      <p class="card-host">{{ s.host }}</p>
+    </div>
+    <p class="card-description">{{ s.summary }}</p>
+    <div class="card-footer">
+      <p class="badges">{% for t in tags %}<span class="badge">{{ t }}</span>{% endfor %}</p>
+      <a class="btn btn-outline btn-sm" href="{{ s.repo }}" aria-label="{{ s.name }} kaynak kodu">{% include icon.html name="github" %}Kaynak</a>
+    </div>
+  </article>
+{%- endfor %}
+</div>

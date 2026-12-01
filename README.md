@@ -19,6 +19,9 @@ Alt alan adları `_data/sites.yml` dosyasındadır; ana sayfadaki ve `/calismala
 | s3manager.bahadirdogru.com | bahadirdogru/S3MANAGER (`docs/`) |
 | netsis.bahadirdogru.com | bahadirdogru/netsis-documentation-examples (`docs/`) |
 | tsoft.bahadirdogru.com | bahadirdogru/tsoft-documentation-examples (`docs/`) |
+| quark.bahadirdogru.com | bahadirdogru/quark (`docs/`) |
+
+Alt siteler aynı temayı kullanır (her biri kendi vurgu tonuyla, dış bağımlılık olmadan) ve altbilgilerinde birbirine bağlanır. Yeni bir site eklendiğinde her depodaki `_data/family.yml` dosyasına da (netsis ve tsoft’ta `tools/theme/_data/family.yml`) bir kayıt eklenir.
 
 Görünüm [shadcn/ui](https://ui.shadcn.com) tasarım dilini izler (imzanın mavisi vurgu rengi, her projeye ayrı ton, Geist yazı tipi, açık/koyu tema düğmesi). React veya Tailwind kullanılmaz; bileşen stilleri `assets/css/site.css` içinde düz CSS’tir. Renk değişkeni adları shadcn ile aynıdır. Yazı tipleri `assets/fonts/` altında, SIL OFL lisanslıdır.
 

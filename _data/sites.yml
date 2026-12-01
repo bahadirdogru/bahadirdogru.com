@@ -4,7 +4,7 @@
 - name: bdhtml2pdf
   url: https://bdhtml2pdf.bahadirdogru.com/
   host: bdhtml2pdf.bahadirdogru.com
-  tag: Rust · GPL-3.0
+  tag: Rust · AGPL-3.0
   summary: HTML ve JavaScript’i tarayıcı olmadan vektör PDF’e çeviren, wkhtmltopdf’in modern halefi. Tek küçük süreç.
   repo: https://github.com/bahadirdogru/bdhtml2pdf
 
@@ -18,7 +18,7 @@
 - name: S3MANAGER
   url: https://s3manager.bahadirdogru.com/
   host: s3manager.bahadirdogru.com
-  tag: Rust · Tauri · SvelteKit · GPL-3.0
+  tag: Rust · Tauri · SvelteKit · AGPL-3.0
   summary: DigitalOcean Spaces ve diğer S3 uyumlu depolar için Windows, Linux ve macOS’ta çalışan açık kaynak masaüstü dosya yöneticisi.
   repo: https://github.com/bahadirdogru/S3MANAGER
 
@@ -35,3 +35,10 @@
   tag: E-ticaret · API
   summary: T-Soft REST1, Admin API v3, uygulama platformu, Storefront API ve tema kodlama için Türkçe başvuru belgesi. Topluluk belgesidir, resmî bir T-Soft yayını değildir.
   repo: https://github.com/bahadirdogru/tsoft-documentation-examples
+
+- name: quark
+  url: https://quark.bahadirdogru.com/
+  host: quark.bahadirdogru.com
+  tag: Rust · React · AGPL-3.0
+  summary: Kısa kodları saklamak yerine hesaplayan, kendi sunucunuzda çalışan bağlantı kısaltıcı. Lucas Olopes’in quark projesinin yalnızca AGPL çekirdeğini içeren çatalı.
+  repo: https://github.com/bahadirdogru/quark

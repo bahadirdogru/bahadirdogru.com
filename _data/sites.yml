@@ -42,3 +42,10 @@
   tag: Rust · React · AGPL-3.0
   summary: Kısa kodları saklamak yerine hesaplayan, kendi sunucunuzda çalışan bağlantı kısaltıcı. Lucas Olopes’in quark projesinin yalnızca AGPL çekirdeğini içeren çatalı.
   repo: https://github.com/bahadirdogru/quark
+
+- name: Katip
+  url: https://katip.bahadirdogru.com/
+  host: katip.bahadirdogru.com
+  tag: Rust · Tauri · Svelte · AGPL-3.0
+  summary: Çevrimdışı çalışan Türkçe masaüstü metin düzenleyici. Sözlük, eş anlamlılar, deyimler, kök ve ek çözümleme, yazım denetimi ve isteğe bağlı yerel yapay zekâ düzeltme.
+  repo: https://github.com/bahadirdogru/katip

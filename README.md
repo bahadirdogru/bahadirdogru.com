@@ -20,6 +20,7 @@ Alt alan adları `_data/sites.yml` dosyasındadır; ana sayfadaki ve `/calismala
 | netsis.bahadirdogru.com | bahadirdogru/netsis-documentation-examples (`docs/`) |
 | tsoft.bahadirdogru.com | bahadirdogru/tsoft-documentation-examples (`docs/`) |
 | quark.bahadirdogru.com | bahadirdogru/quark (`docs/`) |
+| katip.bahadirdogru.com | bahadirdogru/katip (`docs/`) |
 
 Alt siteler aynı temayı kullanır (her biri kendi vurgu tonuyla, dış bağımlılık olmadan) ve altbilgilerinde birbirine bağlanır. Yeni bir site eklendiğinde her depodaki `_data/family.yml` dosyasına da (netsis ve tsoft’ta `tools/theme/_data/family.yml`) bir kayıt eklenir.
 

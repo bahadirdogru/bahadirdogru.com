@@ -1,10 +1,11 @@
 ---
 title: Katip
-excerpt: Yerel yapay zekâ ile çalışan Türkçe metin düzenleyici. Değişiklik izi Word’dekine benzer.
+excerpt: Çevrimdışı çalışan Türkçe masaüstü metin düzenleyici. Dil araçları ve isteğe bağlı yerel yapay zekâ düzeltme.
 order: 2
-stack: Svelte · Go · TypeScript
+stack: Rust · Tauri · Svelte
 link: https://github.com/bahadirdogru/katip
+site: https://katip.bahadirdogru.com/
 ---
 
-Svelte, Go ve TypeScript. Metin düzenleyici yerelde çalışır.
+Rust ve Tauri 2 arka ucu, Svelte 5 arayüzü. Dil araçları cihazda çalışır, veriler cihazdan çıkmaz.
 

@@ -233,6 +233,7 @@ pre:hover .copy-btn, .copy-btn:focus { opacity: 1; }
 .card:nth-child(4) { --h: 155; }
 .card:nth-child(5) { --h: 350; }
 .card:nth-child(6) { --h: 200; }
+.card:nth-child(7) { --h: 90; }
 .card:hover { border-color: oklch(0.68 0.16 var(--h)); box-shadow: 0 8px 24px -8px oklch(0.6 0.17 var(--h) / 35%); }
 .card:hover .card-title .icon { color: oklch(0.6 0.17 var(--h)); }
 .card-header { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .875rem; align-items: center; }
